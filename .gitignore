@@ -1,0 +1,7 @@
+# Build & IDE artifacts
+.pio/
+build/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
